@@ -1,0 +1,42 @@
+2026-03-10 22:23:04.499 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 5m
+2026-03-10 22:23:04.534 | INFO     | backtest.runner:run_for_symbol:104 - Backtest finished for BTC/USDT on 5m: PnL=-60.95, balance=9939.05
+2026-03-10 22:23:04.534 | INFO     | __main__:main:40 - Backtest stats: {'pnl_total': -60.951632891512205, 'final_balance': 9939.048367108486, 'num_trades': 5}
+2026-03-10 22:55:15.711 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 22:57:26.898 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 22:57:27.449 | INFO     | execution.live_runner:run_symbol:48 - Starting live loop for BTC/USDT on 5m
+2026-03-10 22:59:12.952 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 22:59:13.502 | INFO     | execution.live_runner:run_symbol:48 - Starting live loop for BTC/USDT on 5m
+2026-03-10 23:01:07.876 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 23:01:07.886 | INFO     | execution.live_runner:run_symbol:48 - Starting live loop for BTC/USDT on 5m
+2026-03-10 23:03:14.701 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 23:03:14.712 | INFO     | execution.live_runner:run_symbol:43 - Starting live loop for BTC/USDT on 5m
+2026-03-10 23:13:19.448 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 23:13:19.458 | INFO     | execution.live_runner:run_symbol:43 - Starting live loop for BTC/USDT on 5m
+2026-03-10 23:21:50.315 | INFO     | __main__:main:42 - Running LIVE trading for BTC/USDT on 5m
+2026-03-10 23:21:50.325 | INFO     | execution.live_runner:run_symbol:48 - Starting live loop for BTC/USDT on 5m
+2026-03-10 23:21:54.121 | INFO     | execution.live_runner:run_symbol:101 - BTC/USDT 5m RAW SIGNAL => HOLD @ price=70198.82
+2026-03-10 23:21:54.122 | INFO     | execution.live_runner:run_symbol:156 - BTC/USDT 5m: SIGNAL => HOLD (без действий по позиции)
+2026-03-10 23:25:03.720 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 5m
+2026-03-10 23:25:03.755 | INFO     | backtest.runner:run_for_symbol:115 - Backtest finished for BTC/USDT on 5m: PnL=-79.55, balance=9920.45, trades=5, winrate=40.0%, avg_pnl=-15.91, avg_win=235.90, avg_loss=-183.78
+2026-03-10 23:25:03.756 | INFO     | __main__:main:40 - Backtest stats: {'pnl_total': -79.55465780651849, 'final_balance': 9920.445342193481, 'num_trades': 5, 'winrate': 40.0, 'avg_pnl': -15.910931561303698, 'avg_win': 235.89659412644716, 'avg_loss': -183.78261535313763}
+2026-03-10 23:26:15.463 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:26:36.613 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:27:45.214 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:27:45.253 | INFO     | backtest.runner:run_for_symbol:115 - Backtest finished for BTC/USDT on 15m: PnL=54.40, balance=10054.40, trades=4, winrate=50.0%, avg_pnl=13.60, avg_win=140.34, avg_loss=-113.14
+2026-03-10 23:27:45.253 | INFO     | __main__:main:40 - Backtest stats: {'pnl_total': 54.403905350470744, 'final_balance': 10054.403905350473, 'num_trades': 4, 'winrate': 50.0, 'avg_pnl': 13.600976337617686, 'avg_win': 140.3443651422298, 'avg_loss': -113.14241246699444}
+2026-03-10 23:28:56.364 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:28:56.417 | INFO     | backtest.runner:run_for_symbol:115 - Backtest finished for BTC/USDT on 15m: PnL=-522.51, balance=9477.49, trades=9, winrate=11.1%, avg_pnl=-58.06, avg_win=340.88, avg_loss=-107.92
+2026-03-10 23:28:56.417 | INFO     | __main__:main:40 - Backtest stats: {'pnl_total': -522.5094738744043, 'final_balance': 9477.490526125597, 'num_trades': 9, 'winrate': 11.11111111111111, 'avg_pnl': -58.05660820826714, 'avg_win': 340.88438525718584, 'avg_loss': -107.92423239144877}
+2026-03-10 23:33:19.078 | INFO     | __main__:main:36 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:33:19.116 | INFO     | backtest.runner:run_for_symbol:115 - Backtest finished for BTC/USDT on 15m: PnL=-44.30, balance=9955.70, trades=2, winrate=50.0%, avg_pnl=-22.15, avg_win=176.15, avg_loss=-220.45
+2026-03-10 23:33:19.117 | INFO     | __main__:main:40 - Backtest stats: {'pnl_total': -44.29992513259248, 'final_balance': 9955.700074867407, 'num_trades': 2, 'winrate': 50.0, 'avg_pnl': -22.14996256629624, 'avg_win': 176.15176885600735, 'avg_loss': -220.45169398859983}
+2026-03-10 23:44:34.886 | INFO     | __main__:main:44 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:45:43.839 | INFO     | __main__:main:44 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:45:45.055 | INFO     | backtest.runner:run_for_symbol:166 - Backtest finished for BTC/USDT on 15m: PnL=-2353.57, balance=7646.43, trades=36, winrate=63.9%, avg_pnl=-65.38, avg_win=52.51, avg_loss=-273.95
+2026-03-10 23:46:29.776 | INFO     | __main__:main:50 - Backtest stats: {'pnl_total': -2353.5745189336876, 'final_balance': 7646.425481066314, 'num_trades': 36, 'winrate': 63.888888888888886, 'avg_pnl': -65.3770699703802, 'avg_win': 52.51231214159734, 'avg_loss': -273.9505921684943}
+2026-03-10 23:49:25.805 | INFO     | __main__:main:44 - Running backtest for BTC/USDT on 15m
+2026-03-10 23:49:27.069 | INFO     | backtest.runner:run_for_symbol:192 - Backtest finished for BTC/USDT on 15m: PnL=-2353.57, balance=7646.43, trades=36, winrate=63.9%, avg_pnl=-65.38, avg_win=52.51, avg_loss=-273.95
+2026-03-10 23:49:27.070 | INFO     | __main__:main:50 - Backtest stats: {'pnl_total': -2353.5745189336876, 'final_balance': 7646.425481066314, 'num_trades': 36, 'winrate': 63.888888888888886, 'avg_pnl': -65.3770699703802, 'avg_win': 52.51231214159734, 'avg_loss': -273.9505921684943}
+2026-03-10 23:58:13.352 | INFO     | __main__:main:44 - Running backtest for ETH/USDT on 15m
+2026-03-10 23:58:14.610 | INFO     | backtest.runner:run_for_symbol:192 - Backtest finished for ETH/USDT on 15m: PnL=-2054.77, balance=7945.23, trades=32, winrate=50.0%, avg_pnl=-64.21, avg_win=80.14, avg_loss=-208.56
+2026-03-10 23:58:14.611 | INFO     | __main__:main:50 - Backtest stats: {'pnl_total': -2054.7677301853487, 'final_balance': 7945.232269814654, 'num_trades': 32, 'winrate': 50.0, 'avg_pnl': -64.21149156829215, 'avg_win': 80.14142410944744, 'avg_loss': -208.56440724603175}
